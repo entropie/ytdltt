@@ -41,7 +41,7 @@ module YTDLTT
     attr_reader :data
 
     DEFAULTS ={
-      variant: :audio,
+      variant: :video,
       videoIncoming: "/home/media/youtube",
       audioIncoming: "/home/media/youtube"
     }
